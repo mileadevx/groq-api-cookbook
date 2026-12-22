@@ -10,7 +10,7 @@ on:
 
 jobs:
   stale:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     # Read repo and write to PRs
     permissions:
       contents: read
